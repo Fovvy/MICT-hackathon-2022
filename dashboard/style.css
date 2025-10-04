@@ -1,0 +1,67 @@
+header,
+
+main,
+ 
+footer {
+  padding-left: 240px;
+}
+/* Search bar */
+
+ 
+
+
+ 
+
+@media only screen and (max-width: 992px) {
+  header,
+  main,
+  footer {
+    padding-left: 0;
+    backdrop-filter: blur(5px);
+  }
+}
+
+#credits li,
+#credits li a {
+  color: white;
+}
+
+#credits li a {
+  font-weight: bold;
+}
+
+ 
+
+.fab-tip {
+  position: fixed;
+  right: 85px;
+  padding: 0px 0.5rem;
+  text-align: right;
+  background-color: #323232;
+  border-radius: 82px;
+  color: #1b0909;
+  width: auto;
+  backdrop-filter: blur(5px);
+}
+
+/* Body of the Home */
+body {
+  background-image: url(34389ea4-city-23204-167c5c5c023.jpg);
+  background-size: cover;
+ 
+   
+}
+/* Icons for the big squares */
+.grey.lighten-3.col.s5.waves-effect {
+  border-radius: 15px;
+}
+.row {
+  border-radius: 15px;
+  
+}
+.nav-wrapper1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(155, 69, 69, 0.034);
+}

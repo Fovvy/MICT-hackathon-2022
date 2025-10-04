@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Alerts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<div class="app" id="app">
+  <main>
+    <div class="bar">
+      <i v-for="i in 3">{{ i }}</i>
+    </div>
+    <section>
+      <aside>
+        <ul v-for="(item, index) in items">
+          <li :class="{ active: active === index }" @click="selectNews(index)" key="index">
+            {{ item.name }}
+            <span>{{ item.news.length }}</span>
+          </li>
+        </ul>
+
+        <button data-tip="Coming Soon">Clear Feed -></button>
+      </aside>
+      <article>
+        <a target="_blank" class="article" v-for="article in getNews" :href="article.url || article.webUrl">
+          <header>
+            <span v-if="!article.webTitle">{{ article.title }}</span>
+            <span v-else>{{ article.webTitle }}</span>
+            <time>{{ formatDate(article.webPublicationDate || article.published_date) }}</time>
+          </header>
+
+          <p v-if="article.abstract">{{ article.abstract }}</p>
+        </a>
+      </article>
+    </section>
+  </main>
+</div>
+<!-- partial -->
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.11/vue.min.js'></script><script  src="./script.js"></script>
+
+</body>
+</html>
